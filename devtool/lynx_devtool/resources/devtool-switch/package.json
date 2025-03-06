@@ -5,8 +5,8 @@
   "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "build": "rspeedy build",
-    "dev": "rspeedy dev",
+    "build": "node init && rspeedy build",
+    "dev": "node init && rspeedy dev",
     "preview": "rspeedy preview"
   },
   "dependencies": {

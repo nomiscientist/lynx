@@ -7,11 +7,11 @@
   "types": "./dist/typings/",
   "source": "src/index.ts",
   "scripts": {
-    "build:ios": "cross-env  TARGET=ios npm run build",
-    "build:android": "cross-env TARGET=android npm run build",
-    "build:web": "cross-env TARGET=web npm run build",
-    "build": "node esbuild.mjs",
-    "build:lib": "tsc",
+    "build:ios": "node init && cross-env  TARGET=ios npm run build",
+    "build:android": "node init && cross-env TARGET=android npm run build",
+    "build:web": "node init && cross-env TARGET=web npm run build",
+    "build": "node init && node esbuild.mjs",
+    "build:lib": "node init && tsc",
     "format": "prettier -w src"
   },
   "author": "Lynx Authors",
@@ -20,15 +20,15 @@
     "output/web",
     "lynx_core.d.ts"
   ],
-  "exports":{
+  "exports": {
     ".": {
       "import": "./dist/index.js",
-      "default":"./dist/index.js"
+      "default": "./dist/index.js"
     },
-    "./web" :{
+    "./web": {
       "import": "./output/web/lynx_core.js",
       "types": "./lynx_core.d.ts",
-      "default":"./output/web/lynx_core.js"
+      "default": "./output/web/lynx_core.js"
     }
   },
   "repository": {

@@ -7,8 +7,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "rsbuild build && cp node_modules/source-map/lib/mappings.wasm dist",
-    "dev": "rsbuild dev"
+    "build": "node init && rsbuild build && cp node_modules/source-map/lib/mappings.wasm dist",
+    "dev": "node init && rsbuild dev"
   },
   "author": "Lynx Authors",
   "license": "Apache-2.0",

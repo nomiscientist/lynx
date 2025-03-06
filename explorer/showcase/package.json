@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "private": true,
   "scripts": {
-    "build": "pnpm --filter @showcase/menu run build"
+    "build": "node init && pnpm --filter @showcase/menu run build"
   },
   "engines": {
     "node": ">=18"

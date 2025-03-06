@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "license": "Apache-2.0",
   "scripts": {
-    "build": "rspeedy build",
-    "build:dev": "rspeedy build --mode=development",
-    "dev": "rspeedy dev"
+    "build": "node init && rspeedy build",
+    "build:dev": "node init && rspeedy build --mode=development",
+    "dev": "node init && rspeedy dev"
   },
   "dependencies": {
     "@lynx-js/react": "0.105.0",
